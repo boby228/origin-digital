@@ -1,0 +1,32 @@
+:root {
+  --color-bg: #0e0e10;
+  --color-surface: #1a1a1e;
+  --color-text: #f5f5f7;
+  --color-muted: #a6a6ad;
+  --color-accent: #ff5c35;
+  --font-base: "Inter", "Segoe UI", Arial, sans-serif;
+  --text-body: 1rem;
+  --text-lead: clamp(1.125rem, 2vw, 1.5rem);
+  --text-title: clamp(2.5rem, 9vw, 7rem);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
+  --page-padding: 1rem;
+  --grid-columns: 4;
+  --radius: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding: 2rem;
+    --grid-columns: 8;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --page-padding: 4rem;
+    --grid-columns: 12;
+  }
+}
